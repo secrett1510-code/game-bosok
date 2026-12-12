@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Maze Escape 3D</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Three.js untuk 3D -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+  <!-- MENU UTAMA -->
+  <div id="menu">
+    <div class="menu-box">
+      <h1>🏰 MAZE ESCAPE</h1>
+      <p class="subtitle">Temukan pintu keluar di setiap level!</p>
+      <div class="info">
+        <p>🎮 <b>WASD / Arrow</b> = Bergerak</p>
+        <p>🖱️ <b>Mouse</b> = Melihat sekitar</p>
+        <p>🚪 Temukan pintu bercahaya untuk naik level</p>
+        <p>⚠️ Semakin tinggi level, semakin sulit!</p>
+      </div>
+      <button id="startBtn">MULAI PETUALANGAN</button>
+    </div>
+  </div>
+
+  <!-- HUD SAAT BERMAIN -->
+  <div id="hud" style="display:none">
+    <div class="hud-item">Level: <span id="levelNum">1</span></div>
+    <div class="hud-item">Waktu: <span id="timeNum">0</span>s</div>
+    <div class="hud-item">Ukuran: <span id="sizeNum">5×5</span></div>
+  </div>
+
+  <!-- CROSSHAIR -->
+  <div id="crosshair" style="display:none">+</div>
+
+  <!-- LEVEL COMPLETE -->
+  <div id="levelComplete" style="display:none">
+    <div class="complete-box">
+      <h2>🎉 LEVEL SELESAI!</h2>
+      <p>Waktu: <span id="completeTime">0</span> detik</p>
+      <p id="nextLevelInfo"></p>
+      <button id="nextBtn">LEVEL BERIKUTNYA →</button>
+    </div>
+  </div>
+
+  <!-- PETUNJUK ARAH (kompas) -->
+  <div id="compass" style="display:none">
+    <div id="compassArrow">↑</div>
+    <div id="compassText">Pintu</div>
+  </div>
+
+  <!-- CANVAS 3D -->
+  <canvas id="gameCanvas"></canvas>
+
+  <!-- INSTRUKSI -->
+  <div id="instructions" style="display:none">
+    Klik untuk mulai bermain (ESC untuk keluar)
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
